@@ -1,4 +1,8 @@
-# AuditMind
+<p align="center">
+  <img src="assets/auditmind.png" width="190" alt="AuditMind: one pocket tool with a magnifier, a wrench and an AI chip">
+</p>
+
+<h1 align="center">AuditMind</h1>
 
 Smart contract vulnerability detection. Solidity contracts are routed through static analysis and
 LLM reasoning; this repo contains the benchmark that decided how the first stage should work.
